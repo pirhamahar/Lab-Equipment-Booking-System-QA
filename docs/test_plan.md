@@ -125,3 +125,4 @@ Generate coverage report:
 
 ### 11. Conclusion
 This Test Plan establishes a structured approach to evaluating the Lab Equipment Booking and Management System. Testing will focus on booking correctness, input validation, equipment availability, stock management, and booking record creation.
+
